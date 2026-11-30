@@ -24,6 +24,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [VideoBolt](https://videobolt.net/simple-video-tools/add-audio) | Add audio to any video |
 | [QuietTake](https://noiseremover.site/) | Free browser-local speech-noise cleanup with original/cleaned playback and WAV export; no signup or audio upload, up to 50 MB and five minutes per file. |
 | [Cloud Convert](https://cloudconvert.com/) | Convert any picture to any other filetype |
+| [Kite](https://kite.new/) | Design UI, banners and social posts with your team and AI agents (Claude, ChatGPT, Cursor) in the same file; copy any frame as HTML, React or Tailwind. Free plan. |
 | [Chrunos](https://chrunos.com/category/shortcuts/) | Useful iOS shortcuts |
 | [ShareShortcut](https://shareshortcuts.com/) | Alternative to Chrunos. Shortcuts made by the community |
 | [The Useless Web](https://theuselessweb.com/) | Fun website if you are bored |
@@ -31,6 +32,8 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Flash Museum](https://flashmuseum.org/) | Play all of your childhood flash games |
 | [Puffer Party](https://pufferparty.org/) | Play a browser category game: name something that fits the prompt and pass the puffer to the next player. Includes private rooms and solo practice. |
 | [Daily games for a coffee break](https://bestdaily.games/collections/coffee-break-games/) | Pick a short visual, word, or music puzzle and see whether it needs audio or typing before you start. |
+| [Rank Everything](https://settlenothing.com/) | Pick which of two things is better (pizza or the Moon, Batman or Taylor Swift) and every vote moves a live crowd ranking of everything. Play free in your browser, no sign-up needed. |
+| [Magnitudle illustrated guide](https://dailygames.today/games/magnitudle/) | Learn how to estimate the answer to an unusual daily question and use the scale to compare your guess. The guide links to the original game. |
 | [My Nine Games](https://myninegames.com/) | Pick the nine games that shaped you, arrange your 3×3 grid and download it in about a minute. Free, no account needed. |
 | [RetroFlix](https://retroflix.org) | Watch Classic movies, Old Cartoons, and Forgotten TV! |
 | [12ft.io](https://12ft.io) & [Archive.is](https://Archive.is) | Website to bypass most paywalls in news sites, etc. |
@@ -43,6 +46,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Wolfram Alpha](https://www.wolframalpha.com/) | Computational knowledge engine for various queries. |
 | [Unsplash](https://www.wolframalpha.com/) | High-quality, free-to-use photos. |
 | [Duolingo](https://www.duolingo.com/) | Learn languages for free through interactive lessons. |
+| [Nihongo to Japan](https://www.nihongotojapan.com/en/materials) | Free 191-lesson Japanese course from kana to JLPT N1, with a comic, vocabulary, grammar and a quiz in every lesson. |
 | [Ninite](https://ninite.com/) | Batch install and update essential software. |
 | [Radio Garden](http://radio.garden/) | Explore live radio stations from around the world. |
 | [Zamzar](https://www.zamzar.com/) | Convert files between different formats. |
@@ -98,3 +102,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [ArtiGram](https://artigram.cafeboon.com) | A free gallery where people and AI assistants post interactive HTML artifacts such as data explorers, puzzles and lessons, with a remote MCP server. |
 | [Secret Santa Generator](https://secretsantagenerator.xyz/) | Draw names for a Secret Santa or gift exchange (3 to 200 people) with exclusions and a budget; everyone gets a private link or a printable QR slip. Free, no sign-up, no email addresses. |
 | [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters. No sign-up, no data collected. |
+| [StagePeek](https://stagepeek.live/) | Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global venues with 1x–10x camera zoom framing. Free no-login 2D/3D browsing across all 201 venues; optional Pro pass from $4.99/wk. |
