@@ -103,3 +103,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Secret Santa Generator](https://secretsantagenerator.xyz/) | Draw names for a Secret Santa or gift exchange (3 to 200 people) with exclusions and a budget; everyone gets a private link or a printable QR slip. Free, no sign-up, no email addresses. |
 | [PayCalcUSA](https://paycalcusa.com) | Free paycheck calculator for all 50 US states — see your take-home pay after federal and state taxes, plus salary-to-hourly and overtime converters. No sign-up, no data collected. |
 | [StagePeek](https://stagepeek.live/) | Interactive 2D seating charts and 3D concert stage-view simulator covering 201 global venues with 1x–10x camera zoom framing. Free no-login 2D/3D browsing across all 201 venues; optional Pro pass from $4.99/wk. |
+| [YayPomo](https://yaypomo.com/) | Free no-signup Pomodoro timer with ambient scenes and lo-fi or rain sound for studying or focused work. |
