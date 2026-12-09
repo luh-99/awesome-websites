@@ -111,3 +111,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Harry Potter House Quiz](https://harrypotterhousequiz.net/) | Answer twelve Hogwarts scenarios in an unofficial house quiz and see the choices behind your result. |
 | [Birthday Countdown](https://birthdaycountdown.me/) | Create a free birthday countdown or group birthday card that friends can fill with notes, stickers, and doodles without an account. |
 | [zig~zag](https://www.zig-zag.fm/) | Discover music by navigating a map of over 3 million releases from the Discogs catalogue, laid out by similarity and coloured by style. Sail around, play what you land on, and listen together with friends in real-time boat parties. Free, account required. |
+| [Device Tool Shed](https://devicetoolshed.com/) | Free browser tests for keyboards, webcams, microphones, monitors and gamepads. |
