@@ -115,3 +115,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [CrossCalc](https://crosscalc.com/) | Free Punnett square calculator for genetics homework: gametes, the 4x4 dihybrid square and phenotype ratios from two parent genotypes. Monohybrid and trihybrid too, no sign-up. |
