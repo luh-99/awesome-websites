@@ -115,3 +115,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [How common is your birthday?](https://sternzeichenrechner.de/daten/geburtstage-deutschland) | Pick a day and a month and see how many children are born on that date in Germany, and how it ranks among all 366 days. In German, no sign-up. |
