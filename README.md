@@ -29,6 +29,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [ShareShortcut](https://shareshortcuts.com/) | Alternative to Chrunos. Shortcuts made by the community |
 | [The Useless Web](https://theuselessweb.com/) | Fun website if you are bored |
 | [Text Match Cut](https://textmatchcut.net/) | Make a text match cut video for TikTok, Reels or Shorts: lock one word and the page flips around it. Free, no account needed. |
+| [SpokesX Free Video Tools](https://www.spokesx.com/tools) | Six free browser tools for TikTok, Reels, and Shorts creators: 9:16/1:1/16:9 safe-zone specs checker, WPM script timer, Hook × CTA A/B test matrix planner, synthetic-media disclosure checklist, and video cost calculators. Free with no sign-up; optional paid AI spokesperson video workspace from $49/month. |
 | [Flash Museum](https://flashmuseum.org/) | Play all of your childhood flash games |
 | [Puffer Party](https://pufferparty.org/) | Play a browser category game: name something that fits the prompt and pass the puffer to the next player. Includes private rooms and solo practice. |
 | [Daily games for a coffee break](https://bestdaily.games/collections/coffee-break-games/) | Pick a short visual, word, or music puzzle and see whether it needs audio or typing before you start. |
