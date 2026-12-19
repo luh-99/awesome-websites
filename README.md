@@ -115,3 +115,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [Block Puzzle](https://www.blockpuzzletorture.store/) | Free browser block puzzle: drag blocks that cannot rotate into a wooden tray to fill every square, and cut oversized pieces with scissors. Includes a shared daily 4×4 board. No download or account. |
