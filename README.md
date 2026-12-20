@@ -77,6 +77,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Calmly Writer](https://www.calmlywriter.com/) | Distraction-free writing platform online. |
 | [Geoguessr](https://www.geoguessr.com/) | Guess locations based on Google Street View images. |
 | [Pixlr](https://pixlr.com/) | Online photo editing tool similar to Photoshop. |
+| [DrawMini](https://drawmini.com/app/) | Free browser drawing app with the Windows 11 Paint layout, no account, works offline after the first load. |
 | [CopyPasteCharacter](https://www.copypastecharacter.com/) | Copy special characters for use. |
 | [Rhymer](http://www.rhymer.com/) | Find rhyming words and syllable counts. |
 | [Privacy.com](https://privacy.com/) | Generate virtual payment cards for online shopping. |
