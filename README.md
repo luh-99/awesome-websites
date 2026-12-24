@@ -115,3 +115,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [NameForge](https://names.aicrawl.de) | Free name generator using real SSA 1880–2025 and Census 2020 data, by era, style and meaning. No account. |
