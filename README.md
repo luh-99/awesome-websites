@@ -115,3 +115,5 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [HaoTongCha](https://524900.xyz/) | Pre-submission format check for Chinese phone-number verification materials (two-element and legal-representative number checks); it checks formatting before you submit and does not decide whether records match. |
+| [HaoMaCha](https://zangxixitech.cn/) | Free lookup of whether a Chinese phone number is flagged as spam/scam by carrier label databases, with official appeal guidance; label removal is a paid per-request service. |
