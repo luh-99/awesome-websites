@@ -14,6 +14,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 
 | Website | Description |
 | --- | --- |
+| [GradeCalculator.top](https://gradecalculator.top/) | Calculate weighted course grades and the score needed on a final exam to reach a target grade. |
 | [Internet Archive](https://archive.org/) | A lot of different archives. You want lost media? They have it. You want old app store links? They got it. |
 | [Wayback Machine](https://web.archive.org/) | Browse archived versions of websites. |
 | [Have I Been Pwned](https://haveibeenpwned.com) | Check if your emails or passwords have been exposed from data breaches, malware, and more. |
