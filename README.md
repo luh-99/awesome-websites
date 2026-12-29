@@ -15,6 +15,7 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | Website | Description |
 | --- | --- |
 | [Internet Archive](https://archive.org/) | A lot of different archives. You want lost media? They have it. You want old app store links? They got it. |
+| [SoundboardTap](https://soundboardtap.com/) | Make a custom 12-pad soundboard and export browser-synthesized effects to WAV. |
 | [Wayback Machine](https://web.archive.org/) | Browse archived versions of websites. |
 | [Have I Been Pwned](https://haveibeenpwned.com) | Check if your emails or passwords have been exposed from data breaches, malware, and more. |
 | [gallery-dl](https://github.com/mikf/gallery-dl) | A command-line tool that lets you download images from almost every website. All while the images are high quality guaranteed! |
