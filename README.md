@@ -115,3 +115,4 @@ A list of useful or fun websites that make the internet a lot easier, improve qu
 | [Goblin Type](https://goblintype.com/) | Take a free personality quiz, then let three friends hatch the type they see in you. No account or download. |
 | [Super Easy Coloring](https://supereasycoloring.com/) | Free, ad-free printable toddler coloring pages for ages 2–5 (US Letter & A4 PDFs), plus browser-local name and photo-to-coloring-page generators with no sign-up or uploads. |
 | [FileToLink](https://filetolink.app/) | Turn any file into a link; recipients need no account. Free up to 10 MB, paid plans from $3/month. |
+| [JLPT Read](https://jlptread.com) | Japanese graded reading (JLPT N5–N1) with toggleable furigana, narration audio, 25 illustrated vocabulary topics, and 6 free no-login study tools (furigana converter, KanjiVG stroke order, printable PDF worksheets) on Web, iOS, and Android. Free web reading & tools; optional Pro from $2.99/mo. |
